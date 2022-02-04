@@ -1,4 +1,4 @@
-![](https://cdn.shopify.com/s/files/1/1538/4743/files/white-sapphire-versus-white-diamond-800.jpg?v=1527727408)
+![](https://www.pinkdiamondinvestments.com.au/wp-content/uploads/2021/06/Why-Invest-in-Pink-Diamonds-1024x576.jpg)
 Business is the most profitable thing in the world. If you want to become rich soon, then you should do business. However, I don’t know why still many people are not interested in investing in diamonds. Last year I made a **[are pink diamonds a good investment](https://novitadiamonds.com/blog/white-sapphires-vs-diamonds-white-sapphires-pros-and-cons)**. And over the year I found almost double profit from this. From my own experience today, we will present some reasons you should invest in the diamond. 
 
 **Established market demand **
